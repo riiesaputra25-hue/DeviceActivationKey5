@@ -2309,4 +2309,10 @@
         "expirydate": "24-2-2041",
         "Allowoffline": true
     },
+    {
+        "device_id": "494a75a400800cda",
+        "key": "494a75a400800cda",
+        "expirydate": "25-2-2041",
+        "Allowoffline": true
+    },
 ]
